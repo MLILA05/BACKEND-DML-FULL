@@ -3,10 +3,11 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Interactive owner-only local profile-photo updater",
+  "description": "Interactive owner-only local profile-photo updater + public FullPP mode",
   "engines": { "node": ">=22" },
   "scripts": {
     "start": "node --env-file-if-exists=.env server.mjs",
+    "start:public": "node public-server.mjs",
     "test": "node --test"
   },
   "dependencies": {
