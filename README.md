@@ -59,3 +59,8 @@ npm test
 ```
 
 Tests exercise the workflow with a **mock** driver and the loopback/key request guard; they do not generate real codes or contact WhatsApp. A live test with your own account is still required.
+
+
+## Unlink verification
+
+The UI separates "logout requested" from "owner verified." The library's logout call is not an independent confirmation from the WhatsApp server. After cleanup, the operator must inspect Linked devices and explicitly confirm the temporary device is absent. If the device remains, remove it manually. The confirmation is local browser state only and the backend does not retain it.

@@ -1,0 +1,17 @@
+{
+  "name": "dml-fullpp-personal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Interactive owner-only local profile-photo updater",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "toxic-baileys": "git+https://github.com/DAUDY17/Dml-Baileys1.git#d7a4daa6e64fa4621982019759bb1b649ca4d8e1",
+    "pino": "9.6.0",
+    "sharp": "0.34.2"
+  }
+}
